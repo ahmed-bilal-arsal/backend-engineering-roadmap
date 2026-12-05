@@ -1,1 +1,22 @@
 /* Add CSS Styling */
+
+/* The first element: a black background and white text */
+.button1 {
+    background-color: black;
+    color: white;
+}
+
+/* The second element**: a yellow background */
+
+.button2 {
+    background-color: yellow;
+}
+
+/* Both elements: a font size of 28px and a list
+of fonts containing `Helvetica` and `Times New Roman`,
+with `sans-serif` as a fallback */
+
+.button1, .button2 {
+    font-size: 28px;
+    font-family: "Times New Roman", Helvetica, sans-serif;
+}

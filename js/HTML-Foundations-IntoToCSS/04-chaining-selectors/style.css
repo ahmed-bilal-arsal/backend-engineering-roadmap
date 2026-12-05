@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+
+/* Make the element with both the `avatar` and `proportioned`
+classes 300 pixels wide. We want it to automatically retain
+its original square proportions, so don't hardcode in a
+pixel value for its height. */
+.avatar.proportioned {
+    width: 300px;
+    height: auto;
+}
+
+/* Make the element with both the `avatar` and `distorted`
+classes 200 pixels wide, then make its height twice as big as
+its width (here you should hardcode in a pixel value). */
+
+.avatar.distorted{
+    width: 200px;
+    height: 400px;
+}

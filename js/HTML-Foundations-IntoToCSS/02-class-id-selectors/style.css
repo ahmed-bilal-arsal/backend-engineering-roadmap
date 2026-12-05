@@ -1,1 +1,32 @@
 /* Add CSS Styling */
+
+
+/* All odd numbered elements: a light red/pink background,
+and a list of fonts containing `Verdana` and `DejaVu Sans`
+with `sans-serif` as a fallback */
+.paras {
+    background-color: rgb(255, 199, 199);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+/* The second element: blue text and a font size of 36px */
+#div1 {
+    color: rgb(38, 0, 255);
+    font-size: 36px;
+}
+
+/* The third element: in addition to the styles for
+all odd numbered elements, add a font size of 24px */
+/* Handled in commonFont Class */
+.commonFont {
+    font-size: 24px;
+}
+
+/* The fourth element: a light green background, a font size
+of 24px, and bold */
+/* font size of 24px is Handled in commonFont class*/
+
+#div2 {
+    background-color: rgb(158, 216, 70);
+    font-weight: bold;
+}
