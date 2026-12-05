@@ -1,0 +1,34 @@
+body {
+  background: gray;
+  font-family: sans-serif;
+}
+
+.card {
+  width: 400px;
+  background: white;
+  margin: 16px auto;
+  padding: 16px;
+}
+
+.button-container {
+  text-align: center;
+}
+
+.title,
+.content,
+.button-container {
+  background: dodgerblue;
+  margin: 10px 0;
+  padding: 5px;
+}
+
+button {
+  background: white;
+  display: block;
+  padding: 5px 30px;
+  margin: 0 auto;
+}
+
+.title{
+  font-size: 16px;
+}
